@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PRELIM_LAB2", "PRELIM_LAB2\PRELIM_LAB2.csproj", "{59D10F52-11D1-45E6-B70D-53C1CECF5DEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59D10F52-11D1-45E6-B70D-53C1CECF5DEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59D10F52-11D1-45E6-B70D-53C1CECF5DEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59D10F52-11D1-45E6-B70D-53C1CECF5DEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59D10F52-11D1-45E6-B70D-53C1CECF5DEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FFC3DF0F-A05B-4C04-A293-E1916B65FCB6}
+	EndGlobalSection
+EndGlobal
